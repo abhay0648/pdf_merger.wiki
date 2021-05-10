@@ -9,6 +9,6 @@
       }
 
 
-filePath -> List<String> file path.
+paths -> List<String> file path.
 outputDirPath -> Directory path plus file name.
 See example to know more
