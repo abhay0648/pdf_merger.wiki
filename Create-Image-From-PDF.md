@@ -11,3 +11,8 @@
 paths -> PDF Document path.
 outputDirPath -> Directory path plus file name. See example to know more
 
+<br />
+Parameter
+<br />
+maxWidth, maxHeight, createOneImage or multiple by true false
+
