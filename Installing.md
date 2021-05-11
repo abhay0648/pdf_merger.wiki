@@ -15,3 +15,16 @@ dependencies:
 
 import 'package:pdf_merger/pdf_merger.dart';
 
+
+# For Android
+
+Add  these lines in your progaurd
+
+# required to prevent errors from the spongycastle libraries
+-keep class org.spongycastle.** { *; }
+-dontwarn org.spongycastle.**
+
+# For IOS
+
+All set 
+
