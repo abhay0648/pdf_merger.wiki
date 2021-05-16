@@ -1,4 +1,4 @@
-# Add Permission handler for write permission before calling PDF merger
+Add Permission handler for write permission before calling PDF merger
 
 ```
   Future<bool> checkPermission() async {
