@@ -1,6 +1,6 @@
 # Add Permission handler for write permission before calling PDF merger
 
-
+```
   Future<bool> checkPermission() async {
     await PermissionHandler().requestPermissions([PermissionGroup.storage]);
     PermissionStatus permission = await PermissionHandler()
@@ -15,5 +15,6 @@
       return false;
     }
   }
+```
 
 Check out Permission handler doc [Permission Handler](https://pub.dev/packages/permission_handler)
