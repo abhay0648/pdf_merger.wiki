@@ -1,4 +1,4 @@
-# Merge Multiple PDF files
+Merge Multiple PDF files
 
 ```
   //paths is a list of paths, example List<String> allSelectedFilePath. 
