@@ -1,4 +1,4 @@
-# Local File Path Size
+Local File Path Size
 
 ```
    //paths selected file path (String). Example user/android.downlaod/MYPDF.pdf
