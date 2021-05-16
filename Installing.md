@@ -8,7 +8,7 @@ This will add a line like this to your package's pubspec.yaml (and run an implic
 
 
 dependencies:
-  pdf_merger: ^0.0.3
+  pdf_merger: ^0.0.4
 
 
 # Import it
@@ -20,9 +20,11 @@ import 'package:pdf_merger/pdf_merger.dart';
 
 Add  these lines in your progaurd
 
-# required to prevent errors from the spongycastle libraries
+```
+//required to prevent errors from the spongycastle libraries
 -keep class org.spongycastle.** { *; }
 -dontwarn org.spongycastle.**
+```
 
 # For IOS
 
