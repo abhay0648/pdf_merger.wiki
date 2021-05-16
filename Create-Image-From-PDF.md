@@ -1,4 +1,4 @@
-# Create Image From PDF
+Create Image From PDF
 
 ```
  //paths selected file path (String). Example user/android.downlaod/MYPDF.pdf
