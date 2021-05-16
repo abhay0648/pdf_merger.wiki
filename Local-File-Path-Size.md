@@ -1,11 +1,12 @@
 # Local File Path Size
 
-
-  SizeForLocalFilePathResponse response  = await PdfMerger.sizeForLocalFilePath(path: singleFile);
-
- if(response.status == "success") {
-       //Success
-      }
-
-
-path -> Document File path.See example to know more
+```
+   //paths selected file path (String). Example user/android.downlaod/MYPDF.pdf
+  
+ SizeFormPathResponse response  = await PdfMerger.sizeFormPath(path: singleFile);
+ 
+  if(response.status == "success") {
+   //response.response for size of file
+  //response.message for success message  in String
+  }
+```
